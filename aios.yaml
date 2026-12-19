@@ -1,0 +1,4 @@
+name: petclinic-web
+runtime: static
+port: 8080
+health: /
